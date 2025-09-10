@@ -1,0 +1,12 @@
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\obj\Debug\BatchParameterChanger.csproj.AssemblyReference.cache
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\obj\Debug\BatchParameterChanger.csproj.CoreCompileInputs.cache
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\bin\Debug\BatchParameterChanger.dll
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\bin\Debug\BatchParameterChanger.pdb
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\obj\Debug\BatchParameterChanger.BatchChangerForm.resources
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\obj\Debug\BatchParameterChanger.csproj.GenerateResource.cache
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\obj\Debug\BatchParameterChanger.dll
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\obj\Debug\BatchParameterChanger.pdb
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\obj\Debug\ConditionWindow.baml
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\obj\Debug\ConditionWindow.g.cs
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\obj\Debug\BatchParameterChanger_MarkupCompile.cache
+C:\Users\kengo.tanaka\source\repos\BatchParameterChanger\BatchParameterChanger\obj\Debug\BatchParameterChanger.g.resources
